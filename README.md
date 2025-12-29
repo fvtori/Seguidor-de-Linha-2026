@@ -1,14 +1,28 @@
-# *(categoria do robô)*
+# *Robô da Categoria Seguidor de Linha*
 
-Este é um template para organização de projetos de robôs *(categoria do robô)*. Use este template como base para organizar seu projeto. Modifique os README para atender aos requisitos.
+Robô desenvolvido para participar da RoboCore Experience 2026 na categoria “Seguidor de Linha”, representando o projeto G.E.A.R..
 
 ## Estrutura do Projeto
 
-Este template fornece uma estrutura organizada para desenvolvimento do robô *(categoria do robô)*, com diretorios específicos para cada aspecto do projeto:
+Este repositório contém o processo de criação e desenvolvimento da equipe do seguidor de linha, composta por sete membros com as seguintes funções:
+
+Célio — Líder Técnico/Estruturas Mecânicas
+
+Fernanda — Gestora de Projeto
+
+Leandra — Programação
+
+Matheus Eduardo — Programação
+
+Luan — Eletrônica
+
+Natália — Staff
+
+Evellyn — Staff
 
 ## Organização dos Diretórios
 ```
-CATEGORIA_DO_ROBÔ_ANO/
+CATEGORIA_SEGUIDOR_DE_LINHA_2026/
 ├── code/                       # Implementação da programação
 │
 ├── docs/                       # Documentação do código
@@ -19,9 +33,7 @@ CATEGORIA_DO_ROBÔ_ANO/
 │
 ├── misc/                       # Miscelânea
 │
-├── simu/                       # Simulação (OPCIONAL)
+├── simu/                       # Simulação 
 │
 └── README.md --> ESTE ARQUIVO  # Resumo geral dos diretórios
 ```
-
-Cada pasta contém um README interno com instruções específicas de uso, dependências e explicações específicas.
